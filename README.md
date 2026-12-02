@@ -1,4 +1,4 @@
-# claude-projects-config-sample
+# projects-core-config-template
 
 Claude Projects のプロジェクト指示と auto mode の許可表を GitHub で管理する plugin `projects-core` 用のサンプルの設定リポジトリである。
 
