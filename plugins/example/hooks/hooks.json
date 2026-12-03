@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ \"$CLAUDE_CODE_PROJECTS_SESSION\" = 1 ] || exit 0; true"
+          }
+        ]
+      }
+    ]
+  }
+}

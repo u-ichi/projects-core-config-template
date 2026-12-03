@@ -1,0 +1,13 @@
+{
+  "name": "projects-core-config-template",
+  "owner": {
+    "name": "your-name"
+  },
+  "plugins": [
+    {
+      "name": "example",
+      "source": "./plugins/example",
+      "description": "skill・hook・output style の配置例をまとめた見本 plugin"
+    }
+  ]
+}
