@@ -1,11 +1,11 @@
 # projects-core-config-template
 
-plugin `projects-core` 用の設定リポジトリのひな形である。`projects-core` は、設定リポジトリ1つに置いた指示と plugin（skill・hook・output style）を、Claude Projects の全プロジェクトとスレッドに自動で適用し続ける。このひな形は各段の指示と自分の plugin の両方の見本を持つ。
+plugin `projects-core` 用の設定リポジトリのひな形である。`projects-core` は、設定リポジトリ1つに置いた指示と plugin（skill・hook・output style）を、Claude Projects の全プロジェクトとスレッドに自動で適用し続ける。このひな形は、ルートとプロジェクトのディレクトリの指示と、自分の plugin の両方の見本を持つ。
 
 ## 使い方
 
 1. このリポジトリの **Use this template** から自分の private リポジトリを作る（public リポジトリの fork は private にできないため、fork では作らない）。
-2. `projects/example/` を自分のプロジェクト名に変えるか新しいディレクトリを追加し、各段の `AGENTS.md` と `settings.md` を書き換える。
+2. `projects/example/` を自分のプロジェクトの名前に変えるか新しいディレクトリを足し、`AGENTS.md` と `settings.md` を書き換える。複数のプロジェクトに共通する指示と設定を置きたいときは、`projects/<project-group>/<project>/` のようにプロジェクトグループのディレクトリをはさみ、そこに `AGENTS.md` と `settings.md` を置く。
 3. `.claude-plugin/marketplace.json` の `name` を自分のリポジトリ名に変える。
 4. `plugins/example/` を何をするかを表す名前に変えて使い、`.claude-plugin/marketplace.json` の `name`・`source` と `plugin.json` の `name` も同じ名前に変える。
 5. 自分のリポジトリを https://claude.ai/customize/plugins に marketplace として足し、自分の plugin を入れる。
