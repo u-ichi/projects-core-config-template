@@ -1,0 +1,8 @@
+{
+  "autoMode": {
+    "allow": [
+      "$defaults",
+      "claude/ で始まるブランチへの git push --force-with-lease を許可する。main と既定ブランチへの force push は許可しない。"
+    ]
+  }
+}

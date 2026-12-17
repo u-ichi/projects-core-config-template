@@ -1,0 +1,7 @@
+{
+  "name": "thread-conduct",
+  "description": "コーディネーターとスレッドの進め方を決める skill（coordinator-rules・thread-rules）・hook・output style をまとめた plugin",
+  "author": {
+    "name": "your-name"
+  }
+}

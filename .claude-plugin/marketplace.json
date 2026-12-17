@@ -5,9 +5,9 @@
   },
   "plugins": [
     {
-      "name": "example",
-      "source": "./plugins/example",
-      "description": "skill・hook・output style の配置例をまとめた見本 plugin"
+      "name": "thread-conduct",
+      "source": "./plugins/thread-conduct",
+      "description": "コーディネーターとスレッドの進め方を決める skill（coordinator-rules・thread-rules）・hook・output style をまとめた plugin"
     }
   ]
 }
