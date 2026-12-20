@@ -16,5 +16,5 @@
 
 ## この設定リポジトリで作業するとき
 
-- `AGENTS.md` を変える PR を出す前に、リポジトリのルートで `projects-core instruction-size` を実行し、全プロジェクトが UTF-8 で 16,000 バイト以下であることを確かめる。
-- `plugins/` を変える PR では、CI の plugin の確認（`python3 scripts/check-plugins.py`）が通ることを確かめる。
+- `AGENTS.md`・`AGENTS.claude.md`・`projects-core.json` を変える PR を出す前に、リポジトリのルートで `projects-core instruction-size` と `projects-core check-config --strict` を実行し、全プロジェクトが 16,000 文字以下かつ設定構成に問題が無いことを確認する。
+- `plugins/` を変える PR では、CI の plugin の確認（`python3 scripts/check-plugins.py`）が通ることを確認する。
