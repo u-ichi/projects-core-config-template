@@ -5,7 +5,7 @@ plugin `projects-core` 用の設定リポジトリのひな形である。`proje
 ## 使い方
 
 1. このリポジトリの **Use this template** から自分の private リポジトリを作る（public リポジトリの fork は private にできないため、fork では作らない）。
-2. `projects/example/` を自分のプロジェクトの名前に変えるか新しいディレクトリを足し、`AGENTS.md` と `settings.md` を書き換える。複数のプロジェクトに共通する指示と設定を置きたいときは、`projects/<project-group>/<project>/` のようにプロジェクトグループのディレクトリをはさみ、そこに `AGENTS.md` と `settings.md` を置く。
+2. `projects/example/` を自分のプロジェクトの名前に変えるか新しいディレクトリを足し、`AGENTS.md`・`AGENTS.claude.md`（Claude Projects 専用ルールを分ける場合）・`settings.md` を書き換える。複数のプロジェクトに共通する指示と設定を置きたいときは、`projects/<project-group>/<project>/` のようにプロジェクトグループのディレクトリをはさみ、そこに `AGENTS.md`・`AGENTS.claude.md`・`settings.md` を置く。ルートの `projects-core.json`（`{"schemaVersion": 2}`）は `projects-core` に `AGENTS.claude.md` の階層連結を有効化させる設定ファイルのため、そのまま残す。
 3. `.claude-plugin/marketplace.json` の `name` を自分のリポジトリ名に変える。
 4. `plugins/thread-conduct/` はそのまま使い、中の `coordinator-rules`・`thread-rules` などの skill や output style を自分の運用に合わせて書き換える。たとえば `thread-rules` の状態記号 `[返事待ち]` は、自分の呼び名などに書き換えて使える。
 5. 自分のリポジトリを https://claude.ai/customize/plugins に marketplace として足し、自分の plugin を入れる。
